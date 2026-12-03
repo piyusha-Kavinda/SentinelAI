@@ -1,0 +1,62 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Frontend
+node_modules/
+dist/
+
+# Sensitive information
+.env
+.env.*
+!.env.example
+*.key
+
+# Network traffic and security alerts
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.pcap
+*.pcapng
+*.log
+
+# Geolocation databases
+*.mmdb
+*.tar
+*.tar.gz
+
+# Raw datasets
+data/raw/
+
+# Editor files
+.vscode/
+Thumbs.db
+.DS_Store
+
+# Ignore nested empty Git repository
+/SentinelAI/
+
+# Additional geolocation protection
+data/geoip/
+*.tar.gz
+
+# Additional database protection
+*.db-journal
+*.sqlite-wal
+*.sqlite-shm
+
+# Local secrets
+.streamlit/secrets.toml
+*.pem
+
+# Old source code backups
+*_backup.py
+*_backup.jsx
+*_backup.css
+
+# Processed datasets
+data/processed/
